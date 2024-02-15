@@ -1,0 +1,16 @@
+
+.heading{
+	text-align: center;
+	font-family: cursive;
+}
+th{
+	background-color: #cce;
+	font-size: 28px;
+}
+
+.ceg{
+	color: green;
+}
+.cdr{
+	color: red;
+}

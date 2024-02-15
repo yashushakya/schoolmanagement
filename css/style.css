@@ -1,0 +1,644 @@
+.col-md-12{
+	width: 100%;
+	float: left;
+	/*background-color: white;*/
+}
+.col-md-10{
+	width: 81%;
+	float: left;
+}
+.col-md-9{
+	width: 75%;
+	float: left;
+}
+.col-md-8{
+	width: 59%;
+	float: left;
+	padding: 5px;	
+}
+.col-md-6{
+	width: 50%;
+	float: left;
+}
+.col-md-4{
+	width: 33.3%;
+	float: left;
+}
+.col-md-3{
+	width: 25%;
+	float: left;
+}
+.col-md-2{
+	width: 19%;
+	float: left;
+}
+.col-md-1{
+	width: 9%;
+	float: left;
+}
+
+
+#left_sidebar{
+		
+		text-align: center;
+
+}
+#right_sidebar{
+		
+		text-align: center;
+
+}
+
+
+.col-md-6 img{
+         width: 100%;
+         height: 200px;
+}
+
+label{
+		width:97px;
+		display:inline-block;
+		margin-bottom: 8px;
+		margin-top: 10px;
+		text-align: left;
+		
+	}
+select{
+	width:190px;
+	display:inline-block;
+	margin-bottom: 8px;
+	margin-top: 10px;
+	padding: 5px;
+}
+
+.inputbox{
+	padding: 5px;
+}
+
+.container{
+		border: 1px solid #ccc;
+		padding-bottom: 50px;
+		min-height: 400px;
+}
+	
+.btn{
+	
+		background-color: #4CAF50;
+	    color: white;
+	    padding: 10px 18px;
+	    cursor: pointer;
+	    width: auto;
+	    left: 70px;
+    	position: relative;
+	    margin-bottom: 10px;
+	    opacity: 0.8;
+		
+	}
+	.header{
+		text-align: center;
+
+	}
+	.red{
+		color: red;
+		font-size: 17px;
+	}
+	em{
+		color: red;
+	}
+	.errormsg{
+		text-align: center;
+		color: red;
+		display: inline-block;
+		display: none;
+	}
+
+		
+		.hname{
+			font-size: 50px;
+			text-align: center;
+			font-family: cursive;
+			margin:0;
+			    color: gold;
+    background-color: #008b8b;
+		}
+		.topnav{
+			overflow: auto;
+			background-color: black;
+		}
+		.topnav a{
+			text-decoration:none;
+			float: left;
+			color: white;
+			text-align: center;
+			padding: 14px 16px;
+			font-size:17px;
+			
+		}
+		.topnav a:hover{
+			background-color: #ddd;
+			color: black;			
+		}
+		.topnav a.active{
+			background-color: #ff0000;
+			color: white;
+		}
+		.dropdown{
+			float: left;
+			overflow: hidden;
+		}
+
+
+		.dropdown .dropbtn{
+			font-size: 16px;
+			border: none;
+			outline: none;
+			color: white;
+			padding: 14px 16px;
+			background-color: inherit;
+			font-family: inherit;
+			margin: 0px;
+		}
+		.topnav a:hover, .dropdown:hover .dropbtn{
+			background-color: silver;
+			color: black;
+		}
+	
+		.dropdown-content{
+			display: none;
+			position: absolute;
+			background-color: #f9f9f9;
+			width: 100px;
+			box-shadow: 0px 8px 16px 0px;
+			rgba(0,0,0,0.2);
+			z-index: 1;
+		}
+		.dropdown-content a{
+			float: none;
+			color: black;
+			padding: 12px 16px;
+			text-decoration: none;
+			display: block;
+			text-align: left;
+		}
+		.dropdown-content a:hover{
+			background-color: #ddd;
+		}
+		.dropdown:hover .dropdown-content{
+			display: block;
+			width: 185px;
+		}
+		.login{
+			float: right;
+		}
+		.image{
+			
+			width: 100%;
+			height: 250px;
+			border: none;
+		
+		}
+
+		img{
+			border: 1px solid black;
+		}
+       
+        .caption{
+        	font-size: 25px;
+        	text-align: center;
+        }
+        .link{
+        	text-decoration: none;
+        	color: red;
+        	outline: double ;
+        }
+        .footer{
+        	background: black;
+        	box-sizing: border-box;
+        	margin-top: 5px;
+		}
+		
+       	.footer p{
+   		    color: white;
+		    margin: 0;
+		    padding: 10px;
+		    display: inline-block;
+       	}
+       	.footer_credit{
+       		float: right;
+       	}
+       	body{
+       		margin: 0;
+       	}
+
+	.table{
+		border-collapse: collapse;
+		width: 100%;
+	    max-width: 100%;
+	    margin-bottom: 1rem;
+	    background-color: transparent;
+	    
+	}
+
+.heading{
+	text-align: center;
+	font-family: cursive;
+}
+th{
+	background-color: #000;
+    font-size: 15px;
+    color: white;
+    border: 1px solid black;
+}
+
+td{
+	font-size: 15px;
+	padding: 5px;
+}
+.table td, .table th {
+  
+    vertical-align: top;
+    padding:10px;
+    text-align: center;
+
+    
+}
+tr:nth-child(even) {
+    background-color: white;
+      border: 1px solid white;
+}
+tr:nth-of-type(odd) {
+    background-color: rgba(0,0,0,.05);
+     border: 1px solid #e8e7e3;
+}
+*, ::after, ::before {
+    box-sizing: border-box;
+}
+.back_image{
+ background-image: url('../images/frontend.jpg');
+ background-repeat: no-repeat;
+}
+.para{
+	
+
+	width:25%;
+	float: left;
+}
+.para>h1{
+	color: rgb(255, 255, 255);
+    font-size: 0.9em;
+    padding: 3;
+    font-family: ui-serif;
+    color: #FFFFFF;
+}
+.para_below{
+	padding-top: 160px;
+    padding-left: 50px;
+}
+.para_top{
+	padding-left: 30px;
+}
+.para_head{
+	font-size: 1.3em;
+}
+.ceg{
+	color: green;
+}
+.cdr{
+	color: red;
+}
+.con_form{
+	padding-left: 20px;
+}
+.view_data{
+	padding: 15px;
+}
+.text-center{
+	text-align: center;
+}
+.img-circle {
+    border-radius: 50%;
+}
+.img-thumbnail {
+    display: inline-block;
+    width: 150px;
+    height: auto;
+    padding: 4px;
+    line-height: 1.42857143;
+    background-color: #fff;
+    border: 1px solid #ddd;
+}
+
+
+.back_button{
+	text-align:center;
+}
+
+
+.clearfix{
+	clear:both;
+}
+/******************LOGIN FORM CSS START HERE ********************/
+/* Bordered form */
+form {
+  border: 0px solid #f1f1f1;
+}
+
+/* Full-width inputs */
+input[type=text], input[type=password] {
+  /*width: 100%;*/
+  padding: 8px 8px;
+  margin: 8px 0;
+  display: inline-block;
+  border: 1px solid #ccc;
+  box-sizing: border-box;
+}
+.field{
+	font-size: 16px;
+	padding-left: 70px;
+	margin-top: 10px;
+	border: 1px solid grey;
+}
+.main_container{
+	width: 500px;
+  position: relative;
+  box-sizing: border-box;
+  left: 45vh;
+  border-radius: 5px;
+  background-color: white;
+  box-shadow: 0 3px 1px -2px rgb(0 0 0 / 20%), 0 2px 2px 0 rgb(0 0 0 / 14%), 0 1px 5px 0 rgb(0 0 0 / 12%);
+    border-radius: 10px;
+    padding: 15px 20px;
+    margin-top: 20px; 
+}
+/******Login Form input Field **/
+.login_input{
+	width: 100%;
+}
+/* Set a style for all buttons */
+.submit_button {
+  background-color: #4CAF50;
+  color: white;
+  padding: 14px 20px;
+  margin: 8px 0;
+  border: none;
+  cursor: pointer;
+  width: 100%;
+}
+
+/* Add a hover effect for buttons */
+button:hover {
+  opacity: 0.8;
+}
+
+/* Extra style for the cancel button (red) */
+.cancelbtn {
+  width: auto;
+  padding: 10px 18px;
+  background-color: #f44336;
+}
+
+/* Center the avatar image inside this container */
+.imgcontainer {
+  text-align: center;
+  margin: 24px 0 12px 0;
+}
+
+/* Avatar image */
+img.avatar {
+  width: 30%;
+  border-radius: 50%;
+}
+
+/* Add padding to containers */
+.container {
+     
+    min-height: 580px;
+    background-color: #edebec;
+}
+  
+}
+
+/* The "Forgot password" text */
+span.psw {
+  float: right;
+  padding-top: 16px;
+}
+
+/* Change styles for span and cancel button on extra small screens */
+@media screen and (max-width: 300px) {
+  span.psw {
+    display: block;
+    float: none;
+  }
+  .cancelbtn {
+    width: 100%;
+  }
+}
+/**************LOGIN FORM CSS ENDED HERE *********************/
+/**************MESSAGE BOX CSS STARTS FROM HERE**************/
+.success_msg{
+	color: #155724;
+    background-color: #d4edda;
+    border-color: #c3e6cb;
+    padding: 12px;
+    margin: 10px;
+    font-size: 25px;
+}
+.error_msg{
+	color: #721c24;
+    background-color: #f8d7da;
+    border-color: #f5c6cb;
+    padding: 10px;
+}
+.msg_close{
+	float: right;
+	background-color: #d4edda;
+	border: none;
+	
+}
+.details{
+margin-left: 50px;
+
+}
+.action_icon{ 
+ height:25px; 
+ width:25px;
+ border: none;
+}
+/****SEARCH INPUT FIELD *******/
+.search_box{
+	float: left;
+	width: 100%;
+}
+.search_button{
+	margin-left: 10px;
+    border: 1px solid #aaa;
+    padding: 3px 7px;
+    color: #111;
+    text-decoration: none;
+    background: #cce;
+    font-weight: bold;
+    border-radius: 12px;
+    -webkit-border-radius: 12px;
+    -moz-border-radius: 12px;
+    text-shadow: 0 1px 0 #fff;
+    background-size: 100% 100%;
+
+}
+.subject{
+	border:1px solid black;
+	padding:5px;
+}
+.text_decoration{
+	text-decoration: none;
+}
+.add_btn{
+	background-color: #7be67b;
+}
+.left{
+	float: left;
+}
+
+/*********PAGINATION CSS STARTS FROM HERE ********/
+
+.pagination {
+    display: inline-block;
+    padding-left: 0;
+    margin: 20px 0 0 5px;
+    position: absolute;
+    border-radius: 4px;
+    bottom: 10px;
+    left: 210px;
+
+}
+.pagination>li:first-child>a, .pagination>li:first-child>span {
+    margin-left: 0;
+    border-top-left-radius: 4px;
+    border-bottom-left-radius: 4px;
+}
+.pagination>li>a, .pagination>li>span {
+    position: relative;
+    float: left;
+    padding: 6px 12px;
+    margin-left: -1px;
+    line-height: 1.42857143;
+    color: #337ab7;
+    text-decoration: none;
+    background-color: #fff;
+    border: 1px solid #ddd;
+}
+.pagination>li {
+    display: inline;
+}
+.student_list_container{
+	height:250px;
+}
+/**********SLIDER CSS STARTS FROM HERE ****/
+{box-sizing:border-box}
+
+/* Slideshow container */
+.slideshow-container {
+  max-width: 1000px;
+  position: relative;
+  margin: auto;
+}
+
+/* Hide the images by default */
+.mySlides {
+  display: none;
+}
+
+/* Next & previous buttons */
+.prev, .next {
+  cursor: pointer;
+  position: absolute;
+  top: 50%;
+  width: auto;
+  margin-top: -22px;
+  padding: 16px;
+  color: white;
+  font-weight: bold;
+  font-size: 18px;
+  transition: 0.6s ease;
+  border-radius: 0 3px 3px 0;
+  user-select: none;
+}
+
+/* Position the "next button" to the right */
+.next {
+  right: 0;
+  border-radius: 3px 0 0 3px;
+}
+
+/* On hover, add a black background color with a little bit see-through */
+.prev:hover, .next:hover {
+  background-color: rgba(0,0,0,0.8);
+}
+
+/* Caption text */
+.text {
+  color: #f2f2f2;
+  font-size: 15px;
+  padding: 8px 12px;
+  position: absolute;
+  bottom: 8px;
+  width: 100%;
+  text-align: center;
+}
+
+/* Number text (1/3 etc) */
+.numbertext {
+  color: #f2f2f2;
+  font-size: 12px;
+  padding: 8px 12px;
+  position: absolute;
+  top: 0;
+}
+
+/* The dots/bullets/indicators */
+.dot {
+  cursor: pointer;
+  height: 15px;
+  width: 15px;
+  margin: 0 2px;
+  background-color: #bbb;
+  border-radius: 50%;
+  display: inline-block;
+  transition: background-color 0.6s ease;
+}
+
+
+
+/* Fading animation */
+.fade {
+  -webkit-animation-name: fade;
+  -webkit-animation-duration: 1.5s;
+  animation-name: fade;
+  animation-duration: 1.5s;
+}
+
+@-webkit-keyframes fade {
+  from {opacity: .4}
+  to {opacity: 1}
+}
+
+@keyframes fade {
+  from {opacity: .4}
+  to {opacity: 1}
+}
+.slider_image{
+  width: 100%;
+  height: 300px;
+}
+/*********END OF SLIDER CSS ********/
+.caret{
+	display: inline-block;
+    width: 0;
+    height: 0;
+    margin-left: 2px;
+    vertical-align: middle;
+    border-top: 4px dashed;
+    border-top: 4px solid \9;
+    border-right: 4px solid transparent;
+    border-left: 4px solid transparent;
+}

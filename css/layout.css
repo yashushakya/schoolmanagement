@@ -1,0 +1,101 @@
+ul.lang {
+	float: right;
+}
+ul.lang li{
+	list-style: none;
+	float: left;
+}ul.lang li img{
+	width: 15px;
+}ul.lang li:nth-child(2) {
+	background: #73b547;
+}
+.nopadding{
+	padding: 0!important;
+}
+.top-bar {
+    border-top: solid 3px #73b547;
+    margin-top: 10px;
+}ul.lang li{
+	padding: 7px;
+}.top-bar span{
+	padding: 7px;
+	display: inline-block;
+	color: #0a483b;
+}.border-radius{
+	border-radius: 50px!important;
+}
+.menu{
+	clear: both;
+background: #73b547 !important;
+border-radius: 86px !important;
+margin-top: 15px;
+display: block;
+float: left;
+width: 100%;
+}.menu li a{
+	color: #3f7843!important;
+	font-weight: bold;
+	font-size: 16px;
+	text-transform: uppercase;
+}
+.menu li.active a{
+	background: #3f7843!important;
+	color: #ffffff!important;
+}.dropdown-menu li a{color:#73b547 !important; }
+.highlights,.news{
+	margin-top:30px; 
+	margin-bottom:30px; 
+}
+.highlights .box h4{
+	background: #73b547;
+	font-size: 16px;
+	text-transform: uppercase;
+	color: #333333;
+	padding: 10px;
+}.highlights .box{
+   box-shadow: 0 2px 6px -5px #000;
+   -webkit-box-shadow: 0 2px 6px -5px #000;
+   -moz-box-shadow: 0 2px 6px -5px #000;
+   -ms-box-shadow: 0 2px 6px -5px #000;
+}.news{
+	box-shadow: 0 2px 6px -5px #000;
+   -webkit-box-shadow: 0 2px 6px -5px #000;
+   -moz-box-shadow: 0 2px 6px -5px #000;
+   -ms-box-shadow: 0 2px 6px -5px #000;
+}.news h3{
+	margin: 0;
+	color: #0a4b37;
+	font-size: 16px;
+	font-weight: bold;
+}.news p{
+	font-size: 14px;
+	color: #000;
+}.news h5{
+	float: left;
+	padding: 7px 10px;
+	background: #73b547;
+}.news .news-box{
+	margin-bottom: 10px;
+	margin-top: 10px;
+}.social-bar{
+    background: #73b547;
+    border-top: 3px solid #518e41;
+    padding: 10px 0;
+}.social-bar img{
+		width: 30px;
+		margin-right: 5px;
+		margin-left: 5px
+}.openning{
+	color: #0a4b37;
+	font-size: 16px;
+	text-transform: uppercase;
+}
+footer h3{
+	color: #0c4b38;
+	font-size: 18px;
+}
+.copyrights{
+	border-top: 3px solid #518e41;
+	margin-top: 10px;
+	padding: 10px 0;
+}
